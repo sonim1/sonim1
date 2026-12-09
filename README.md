@@ -63,11 +63,11 @@
 <h3 align="center">Latest Posts</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Book Review] Building Agentic AI with Harness Engineering](https://sonim1.com/en/blog/review-agentic-ai-harness-engineering/)
 - [[Course Review] 10x Your Productivity with Claude Code: Learn from a Meta Analyst](https://sonim1.com/en/blog/review-claude-code-productivity-course/)
 - [[Course Review] Claude Does It All](https://sonim1.com/en/blog/review-claude-does-it-all-course/)
 - [[Course Review] Learning Vibe Coding with Claude Code](https://sonim1.com/en/blog/review-vibe-coding-with-claude-code-course/)
 - [[Book Review] Parenting in the AI Era](https://sonim1.com/en/blog/review-parenting-in-the-ai-era/)
-- [[Book Review] Korea's KOSPI at a Glance](https://sonim1.com/en/blog/review-overview-of-korea-kospi/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
