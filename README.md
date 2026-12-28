@@ -63,11 +63,11 @@
 <h3 align="center">Latest Posts</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Course Review] AI Data Analysis at Work: Think Like an Analyst Without Coding](https://sonim1.com/en/blog/review-ai-data-analysis-course/)
 - [[Book Review] Building Agentic AI with Harness Engineering](https://sonim1.com/en/blog/review-agentic-ai-harness-engineering/)
 - [[Course Review] 10x Your Productivity with Claude Code: Learn from a Meta Analyst](https://sonim1.com/en/blog/review-claude-code-productivity-course/)
 - [[Course Review] Claude Does It All](https://sonim1.com/en/blog/review-claude-does-it-all-course/)
 - [[Course Review] Learning Vibe Coding with Claude Code](https://sonim1.com/en/blog/review-vibe-coding-with-claude-code-course/)
-- [[Book Review] Parenting in the AI Era](https://sonim1.com/en/blog/review-parenting-in-the-ai-era/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
